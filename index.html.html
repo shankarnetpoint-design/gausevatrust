@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ग्रामीण गौ सेवा एंड समाज कल्याण ट्रस्ट</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(-45deg,#f3f4f6,#ffffff,#e6ffe6,#fff0e6);
+background-size:400% 400%;
+animation:bgMove 15s ease infinite;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+header{
+background: linear-gradient(90deg,#0f7b0f,#ff9933);
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+header h1{
+margin:0;
+font-size:32px;
+}
+
+nav{
+background:#111;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ff9933;
+}
+
+section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+color:#0f7b0f;
+margin-bottom:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.counter-box{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+text-align:center;
+}
+
+.counter{
+font-size:40px;
+font-weight:bold;
+color:#ff9933;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#ff9933;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin-top:15px;
+}
+
+.btn:hover{
+background:#e67e22;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🐄 ग्रामीण गौ सेवा एंड समाज कल्याण ट्रस्ट</h1>
+<p><b>Registration No:</b> 13 | <b>Established:</b> 2026</p>
+<p><b>ग्राम दून्दपुर, ब्लाक आसफपुर, जिला बदायूं, उत्तर प्रदेश</b></p>
+<a href="#donation" class="btn">🙏 दान करें</a>
+</header>
+
+<nav>
+<a href="#about">हमारे बारे में</a>
+<a href="#gallery">गैलरी</a>
+<a href="#impact">सेवा आँकड़े</a>
+<a href="#contact">संपर्क</a>
+</nav>
+
+<section id="about">
+<h2>हमारे बारे में</h2>
+<div class="card">
+ग्रामीण गौ सेवा एंड समाज कल्याण ट्रस्ट की स्थापना 2026 में गौ संरक्षण एवं समाज सेवा हेतु की गई।  
+<br><br>
+<b>अध्यक्ष:</b> शंकर प्रजापति<br>
+<b>सचिव:</b> सोनू रावत<br>
+<b>कोषाध्यक्ष:</b> मान सिंह प्रजापति
+</div>
+</section>
+
+<section id="gallery">
+<h2>📸 हमारी गौ सेवा गतिविधियाँ</h2>
+<div class="gallery">
+<img src="gau1.jpg">
+<img src="gau2.jpg">
+<img src="gau3.jpg">
+</div>
+</section>
+
+<section id="impact">
+<h2>हमारी सेवा उपलब्धियाँ</h2>
+<div class="counter-box">
+<div>
+<div class="counter" data-target="150">0</div>
+<p>गौ सेवा</p>
+</div>
+
+<div>
+<div class="counter" data-target="50">0</div>
+<p>समाज सेवा कार्यक्रम</p>
+</div>
+
+<div>
+<div class="counter" data-target="300">0</div>
+<p>सेवाभावी सदस्य</p>
+</div>
+</div>
+</section>
+
+<section id="donation">
+<h2>दान करें</h2>
+<div class="card" style="text-align:center;">
+<p>आपका सहयोग गौ सेवा में महत्वपूर्ण योगदान है।</p>
+<p><b>UPI / बैंक डिटेल जल्द उपलब्ध होगी</b></p>
+</div>
+</section>
+
+<section id="contact">
+<h2>संपर्क करें</h2>
+<div class="card">
+📞 9373855187 <br>
+📧 ggssktrust@gmail.com <br>
+ग्राम दून्दपुर, ब्लाक आसफपुर, तहसील बिसौली, जिला बदायूं, उत्तर प्रदेश
+</div>
+</section>
+
+<footer>
+© 2026 ग्रामीण गौ सेवा एंड समाज कल्याण ट्रस्ट | All Rights Reserved
+</footer>
+
+<script>
+
+const counters=document.querySelectorAll('.counter');
+counters.forEach(counter=>{
+counter.innerText='0';
+const updateCounter=()=>{
+const target=+counter.getAttribute('data-target');
+const c=+counter.innerText;
+const increment=target/100;
+if(c<target){
+counter.innerText=`${Math.ceil(c+increment)}`;
+setTimeout(updateCounter,30);
+}else{
+counter.innerText=target+"+";
+}
+};
+updateCounter();
+});
+
+</script>
+
+</body>
+</html>
